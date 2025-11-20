@@ -1,0 +1,59 @@
+*{
+    
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+p{
+    margin-bottom: 5px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#title{
+    text-align: center;
+    margin-bottom: 10px;
+    padding: 20px;
+
+}
+form{
+    border-radius: 10px;
+    background-color:green;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height:350px;
+}
+#button{
+    display: flex;
+    justify-content: center;
+}
+#f_Msg{
+    position: relative;
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+   margin: 10px;
+   padding: 20px;
+   flex-wrap: wrap;
+  text-align: center;
+  color: white;
+}
+button{
+    width: 50%;
+    margin-top: 5px;
+    justify-content: center;
+    padding: 5px;
+}
+input{
+    margin: 10px;
+    padding: 8px;
+}
+label{
+    margin-left: 10px;
+}
